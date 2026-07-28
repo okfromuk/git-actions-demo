@@ -4,4 +4,4 @@ function loginEmployee(email, password) {
     }
 }
 
-loginEmployee("employee@company.com", "password123");
+loginEmployee("employee@company.com", "password2210");
