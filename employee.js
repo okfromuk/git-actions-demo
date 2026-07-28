@@ -1,7 +1,5 @@
 function registerEmployee(name, department) {
-    console.log(
-        `Employee ${name} registered in ${department} department`
-    );
+    console.log("Testing soft reset");
 }
 
 registerEmployee("Rajani", "Engineering");
