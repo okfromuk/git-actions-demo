@@ -4,4 +4,4 @@ function registerEmployee(name, department) {
     );
 }
 
-registerEmployee("Rahul", "Engineering");
+registerEmployee("Rani", "Engineering");
